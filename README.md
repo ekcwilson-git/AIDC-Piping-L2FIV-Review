@@ -2,11 +2,15 @@
 
 依 `QA與QC/HVAC_L1-L3範本區/通用型管線安裝檢查表.md` 建立的安裝查驗範本審查工作台；介面格式對齊 `AIDC_HVAC_L2L3審查網頁`。
 
-## 線上審查（GitHub Pages）
+## 線上審查
 
-`https://ekcwilson-git.github.io/AIDC-Piping-L2FIV-Review/`
+| 平台 | URL |
+|------|-----|
+| **Vercel（建議）** | https://aidc-piping-l2fiv-review.vercel.app |
+| GitHub Pages | https://ekcwilson-git.github.io/AIDC-Piping-L2FIV-Review/ |
 
-（若尚未啟用，於倉庫 Settings → Pages 將 Source 設為 `main`／`/ (root)`。）
+Vercel 已串接 GitHub repo：`main` 推送後會自動重新部署。  
+儀表板：https://vercel.com/ekc1/aidc-piping-l2fiv-review
 
 ## 本機開啟
 
